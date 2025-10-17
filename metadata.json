@@ -1,0 +1,7 @@
+{
+  "name": "FinPersona - AI Assistant",
+  "description": "An intelligent, empathetic, and practical AI Financial & Lifestyle Assistant to help you manage money wisely, identify saving/investment opportunities, and suggest affordable lifestyle choices.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
